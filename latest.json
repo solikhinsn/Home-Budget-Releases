@@ -1,7 +1,7 @@
 {
-    "releaseUrl":  "https://github.com/solikhinsn/Home-Budget-Releases/releases/tag/v1.0.16",
-    "downloadUrl":  "https://github.com/solikhinsn/Home-Budget-Releases/releases/download/v1.0.16/Kasku-v1.0.16.apk",
-    "version":  "1.0.16",
-    "tag":  "v1.0.16",
-    "notes":  "Pembaruan dokumen Terms \u0026 Conditions, Privacy Policy, dan informasi QRIS di Pengaturan untuk skema uji coba gratis 40 hari serta aktivasi satu kali."
+    "releaseUrl":  "https://github.com/solikhinsn/Home-Budget-Releases/releases/tag/v1.0.17",
+    "downloadUrl":  "https://github.com/solikhinsn/Home-Budget-Releases/releases/download/v1.0.17/Kasku-v1.0.17.apk",
+    "version":  "1.0.17",
+    "tag":  "v1.0.17",
+    "notes":  "Status trial isPro, notifikasi pengingat aktivasi (hari ke-7, 2, 1 \u0026 habis), persetujuan TnC \u0026 Privacy saat daftar, tombol aktivasi di Pengaturan, dan perbaikan kontras hover menu Navbar."
 }
