@@ -1,7 +1,7 @@
 {
-    "releaseNotes":  "Release v1.0.10:\n- Check for updates automatically on login as well as startup\n- Fetch latest.json from GitHub CDN to avoid API rate limits\n- Show login errors via toast popup only",
-    "tag_name":  "v1.0.10",
-    "releaseUrl":  "https://github.com/solikhinsn/Home-Budget-Releases/releases/tag/v1.0.10",
-    "version":  "1.0.10",
-    "downloadUrl":  "https://github.com/solikhinsn/Home-Budget-Releases/releases/download/v1.0.10/Home-Budget-v1.0.10.apk"
+    "releaseNotes":  "Release v1.0.11:\n- Refine Privacy Policy \u0026 Terms \u0026 Conditions wording\n- Update contact email to support@atrastudio.id",
+    "tag_name":  "v1.0.11",
+    "releaseUrl":  "https://github.com/solikhinsn/Home-Budget-Releases/releases/tag/v1.0.11",
+    "version":  "1.0.11",
+    "downloadUrl":  "https://github.com/solikhinsn/Home-Budget-Releases/releases/download/v1.0.11/Home-Budget-v1.0.11.apk"
 }
