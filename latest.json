@@ -1,7 +1,7 @@
 {
-    "releaseNotes":  "Release v1.0.12:\n- Switch authentication server domain to auth.atrastudio.id",
-    "tag_name":  "v1.0.12",
-    "releaseUrl":  "https://github.com/solikhinsn/Home-Budget-Releases/releases/tag/v1.0.12",
-    "version":  "1.0.12",
-    "downloadUrl":  "https://github.com/solikhinsn/Home-Budget-Releases/releases/download/v1.0.12/Home-Budget-v1.0.12.apk"
+    "releaseNotes":  "Release v1.0.13:\n- Rebrand app to Kasku with new logo \u0026 Bold Dark Tech theme\n- Add weekly expense comparison \u0026 monthly income charts\n- Auto-compress profile avatar image on upload\n- Update footer to @2026 atrastudio.id, All Rights Reserved",
+    "tag_name":  "v1.0.13",
+    "releaseUrl":  "https://github.com/solikhinsn/Home-Budget-Releases/releases/tag/v1.0.13",
+    "version":  "1.0.13",
+    "downloadUrl":  "https://github.com/solikhinsn/Home-Budget-Releases/releases/download/v1.0.13/Kasku-v1.0.13.apk"
 }
