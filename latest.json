@@ -1,7 +1,7 @@
 {
-    "releaseNotes":  "Release v1.0.14:\n- Fix MobileBottomNav contrast on Bold Dark Tech theme\n- Update Android launcher icon to Kasku logo",
-    "tag_name":  "v1.0.14",
-    "releaseUrl":  "https://github.com/solikhinsn/Home-Budget-Releases/releases/tag/v1.0.14",
-    "version":  "1.0.14",
-    "downloadUrl":  "https://github.com/solikhinsn/Home-Budget-Releases/releases/download/v1.0.14/Kasku-v1.0.14.apk"
+    "releaseNotes":  "Release v1.0.15:\n- Add 40-day free trial \u0026 locked-amount EMVCo QRIS activation (Rp 30.000 promo / Rp 50.000 from Apr 2027)\n- Add Plan vs Realization donut charts for current \u0026 previous periods on Cashbook\n- Add server activity logging (signup, login, reset password, qris_download)\n- Fix Save QRIS button on web/desktop \u0026 update QRIS image",
+    "tag_name":  "v1.0.15",
+    "releaseUrl":  "https://github.com/solikhinsn/Home-Budget-Releases/releases/tag/v1.0.15",
+    "version":  "1.0.15",
+    "downloadUrl":  "https://github.com/solikhinsn/Home-Budget-Releases/releases/download/v1.0.15/Kasku-v1.0.15.apk"
 }
