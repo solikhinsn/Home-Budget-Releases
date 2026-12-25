@@ -1,7 +1,7 @@
 {
-    "releaseNotes":  "Release v1.0.15:\n- Add 40-day free trial \u0026 locked-amount EMVCo QRIS activation (Rp 30.000 promo / Rp 50.000 from Apr 2027)\n- Add Plan vs Realization donut charts for current \u0026 previous periods on Cashbook\n- Add server activity logging (signup, login, reset password, qris_download)\n- Fix Save QRIS button on web/desktop \u0026 update QRIS image",
-    "tag_name":  "v1.0.15",
-    "releaseUrl":  "https://github.com/solikhinsn/Home-Budget-Releases/releases/tag/v1.0.15",
-    "version":  "1.0.15",
-    "downloadUrl":  "https://github.com/solikhinsn/Home-Budget-Releases/releases/download/v1.0.15/Kasku-v1.0.15.apk"
+    "releaseUrl":  "https://github.com/solikhinsn/Home-Budget-Releases/releases/tag/v1.0.16",
+    "downloadUrl":  "https://github.com/solikhinsn/Home-Budget-Releases/releases/download/v1.0.16/Kasku-v1.0.16.apk",
+    "version":  "1.0.16",
+    "tag":  "v1.0.16",
+    "notes":  "Pembaruan dokumen Terms \u0026 Conditions, Privacy Policy, dan informasi QRIS di Pengaturan untuk skema uji coba gratis 40 hari serta aktivasi satu kali."
 }
