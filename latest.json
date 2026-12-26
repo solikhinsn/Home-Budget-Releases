@@ -1,7 +1,7 @@
 {
-    "releaseUrl":  "https://github.com/solikhinsn/Home-Budget-Releases/releases/tag/v1.0.17",
-    "downloadUrl":  "https://github.com/solikhinsn/Home-Budget-Releases/releases/download/v1.0.17/Kasku-v1.0.17.apk",
-    "version":  "1.0.17",
-    "tag":  "v1.0.17",
-    "notes":  "Status trial isPro, notifikasi pengingat aktivasi (hari ke-7, 2, 1 \u0026 habis), persetujuan TnC \u0026 Privacy saat daftar, tombol aktivasi di Pengaturan, dan perbaikan kontras hover menu Navbar."
+    "releaseUrl":  "https://github.com/solikhinsn/Home-Budget-Releases/releases/tag/v1.0.18",
+    "downloadUrl":  "https://github.com/solikhinsn/Home-Budget-Releases/releases/download/v1.0.18/Kasku-v1.0.18.apk",
+    "version":  "1.0.18",
+    "tag":  "v1.0.18",
+    "notes":  "Pembaruan klasifikasi jadwal rutin (Sekolah, Arisan, Les, Langganan), logika jatuh tempo mengikuti periode rencana berjalan, favicon Kasku, dan perbaikan versi web."
 }
