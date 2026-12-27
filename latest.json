@@ -1,7 +1,7 @@
 {
-    "releaseUrl":  "https://github.com/solikhinsn/Home-Budget-Releases/releases/tag/v1.0.19",
-    "downloadUrl":  "https://github.com/solikhinsn/Home-Budget-Releases/releases/download/v1.0.19/Kasku-v1.0.19.apk",
-    "version":  "1.0.19",
-    "tag":  "v1.0.19",
-    "notes":  "Penambahan ikon panduan pengguna (Help) di seluruh halaman, perbaikan ikon kalender tema gelap, serta validasi pembayaran cicilan dan dompet di Buku Kas \u0026 halaman Cicilan."
+    "releaseUrl":  "https://github.com/solikhinsn/Home-Budget-Releases/releases/tag/v1.0.20",
+    "downloadUrl":  "https://github.com/solikhinsn/Home-Budget-Releases/releases/download/v1.0.20/Kasku-v1.0.20.apk",
+    "version":  "1.0.20",
+    "tag":  "v1.0.20",
+    "notes":  "Grafik mingguan \u0026 bulanan bisa diklik untuk melihat detail transaksi, tekstur batik pada latar belakang, header kartu lebih tebal, serta hapus jadwal rutin hanya menghapus dari periode rencana berjalan."
 }
